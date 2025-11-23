@@ -2,7 +2,7 @@ public class Main {
     public static void main(String[] args) {
 
         Player p = new Player("Abdi", 22, "Football");
-        Employee e = new Employee("Ahmed", 30, "Software Developer");
+        Employee e = new Employee("Ahmed", 30, "Software Developer","night");
 
         p.displayDetails();
         e.displayDetails();
