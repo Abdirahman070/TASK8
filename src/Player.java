@@ -12,6 +12,6 @@ public class Player extends Person{
         System.out.println("Name: " + name);
         System.out.println("Age: " + age);
         System.out.println("Sport: " + sport);
-        System.out.println("---------------------");
+        
     }
 }
