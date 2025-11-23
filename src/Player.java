@@ -1,5 +1,6 @@
 public class Player extends Person{
     String sport;
+    String position;
 
     public Player(String name, int age, String sport) {
         super(name, age);
