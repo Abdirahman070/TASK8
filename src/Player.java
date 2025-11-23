@@ -7,7 +7,7 @@ public class Player extends Person{
         this.sport = sport;
     }
 
-    @Override
+    
     void displayDetails() {
         System.out.println("PLAYER DETAILS");
         System.out.println("Name: " + name);
