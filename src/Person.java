@@ -11,5 +11,7 @@ abstract class Person {
 
     
 
-   
+    public double computeValue(double factor) {
+        return factor * age;
+    }
 }
