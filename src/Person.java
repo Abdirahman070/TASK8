@@ -9,7 +9,7 @@ abstract class Person {
         this.color = color;
     }
 
-    abstract void displayDetails();
+    
 
     public double computeValue(double factor) {
         return factor * age;
