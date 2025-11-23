@@ -14,6 +14,7 @@ public class Employee extends Person {
         System.out.println("Name: " + name);
         System.out.println("Age: " + age);
         System.out.println("Job Title: " + jobTitle);
+        System.out.println("shiftworking"+shiftworking);
         System.out.println("---------------------");
     }
 }
